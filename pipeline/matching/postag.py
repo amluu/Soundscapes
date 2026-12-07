@@ -14,7 +14,6 @@ def pos_tokenize(text):
         from nltk.tag.perceptron import PerceptronTagger
         _tagger = PerceptronTagger()
     words = [w[:-2] if w.lower().endswith("'s") else w for w in _WORD.findall(text)]
-    # tag before dropping stop words so the tagger has context
     tagged = _tagger.tag(words) if words else []
     return [f'{w.lower()}_{_COARSE[t[0]]}' for w, t in tagged
             if t[0] in _COARSE and len(w) > 1 and w.lower() not in STOP_WORDS]

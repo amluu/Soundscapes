@@ -13,7 +13,7 @@ import time
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
-from train_classifier import chapters  # noqa: E402
+from train_classifier import chapters
 
 ZEROSHOT = """You are helping build a soundscape for a novel. Read the passage and decide whether the \
 target sentence describes or clearly implies a sound a listener could hear, such as a noise, a voice \
@@ -82,8 +82,8 @@ def main():
     ap.add_argument('--model', default='qwen3.8')
     ap.add_argument('--base-url', default='https://ol.sci.pitt.edu')
     ap.add_argument('--window', type=int, default=50)
-    ap.add_argument('--max-tokens', type=int, default=4000, help='room for the answer, and any thinking before it')
-    ap.add_argument('--no-think', action='store_true', help="add Qwen's /no_think switch so it answers directly")
+    ap.add_argument('--max-tokens', type=int, default=4000, help='token limit for the reply, including thinking')
+    ap.add_argument('--no-think', action='store_true', help="append Qwen's /no_think switch")
     ap.add_argument('--id', default='hobbit')
     ap.add_argument('--out', default='data/processed')
     a = ap.parse_args()

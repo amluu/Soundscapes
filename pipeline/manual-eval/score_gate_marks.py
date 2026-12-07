@@ -9,7 +9,7 @@ from itertools import combinations
 
 from sklearn.metrics import cohen_kappa_score
 
-marks = {}  # grader -> segment id -> row
+marks = {}
 for path in sys.argv[1:]:
     with open(path, newline='', encoding='utf-8') as f:
         for r in csv.DictReader(f):

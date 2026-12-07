@@ -3,8 +3,8 @@ import difflib
 import html
 import re
 
-MIN_SCORE = 0.8    # share of the highlight's letters that must be found in our text
-MIN_OVERLAP = 15   # letters a segment must share with a highlight (or half the segment)
+MIN_SCORE = 0.8
+MIN_OVERLAP = 15
 
 
 def read_notebook(path):
@@ -37,7 +37,6 @@ def align(highlight, segments):
         chap += t
         owner += [s['id']] * len(t)
     h = letters(highlight)
-    # anchor on the longest exact run, then align within a window around it
     m = difflib.SequenceMatcher(None, chap, h, autojunk=False).find_longest_match(0, len(chap), 0, len(h))
     lo = max(0, m.a - m.b - 20)
     window = chap[lo:m.a - m.b + len(h) + 20]

@@ -9,7 +9,7 @@ QUOTES = {'\u201c': '"', '\u201d': '"', '\u2018': "'", '\u2019': "'", '\xab': '"
 DASHES = {'\u2013': '-', '\u2014': ' - ', '\u2015': ' - '}
 
 VERSE_MAX_CHARS = 70
-VERSE_MIN_LINES = 3  # this many short lines in a row is a song or poem
+VERSE_MIN_LINES = 3
 
 
 @dataclass

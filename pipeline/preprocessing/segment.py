@@ -47,7 +47,7 @@ def build(chapters):
         if ci:
             text += '\n\n\n'
         ch_start = len(text)
-        spans = []  # (abs_start, abs_end, block_index, is_verse)
+        spans = []
         for bi, block in enumerate(ch.blocks):
             if bi:
                 text += '\n\n'

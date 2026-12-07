@@ -9,7 +9,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..'))
-from pipeline.matching.methods import METHODS, cutoff_for_share, top_k  # noqa: E402
+from pipeline.matching.methods import METHODS, cutoff_for_share, top_k
 
 
 def read_csv(path):

@@ -11,7 +11,7 @@ import sys
 from collections import defaultdict
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'classifier'))
-from train_classifier import chapters  # noqa: E402
+from train_classifier import chapters
 
 COLS = ['item', 'segment_id', 'chapter', 'previous', 'text', 'has_sound', 'audiocaps_id', 'youtube_id',
         'start_sec', 'url', 'caption', 'grade', 'note']
@@ -35,7 +35,7 @@ def main():
         segs = list(csv.DictReader(f))
     with open(a.captions, newline='', encoding='utf-8') as f:
         caps = {r['audiocap_id']: r for r in csv.DictReader(f)}
-    picks = defaultdict(lambda: defaultdict(list))  # segment id -> audiocaps id -> methods
+    picks = defaultdict(lambda: defaultdict(list))
     for m in a.methods:
         with open(os.path.join(a.soundscapes, f'{a.id}.{m}.gated.soundscape.json'), encoding='utf-8') as f:
             for s in json.load(f)['segments']:

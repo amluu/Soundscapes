@@ -1,4 +1,4 @@
-"""eval graded eval sheets by method, with Cohen's kappa between graders.
+"""Score graded eval sheets by method, with Cohen's kappa between graders.
 
     python pipeline/manual-eval/score_eval.py data/processed/hobbit.eval.graded.*.csv
 """
@@ -21,7 +21,7 @@ def main():
     with open(os.path.join(a.out, f'{a.id}.eval_key.csv'), newline='', encoding='utf-8') as f:
         key = {r['item']: r['methods'] for r in csv.DictReader(f)}
     grades = defaultdict(Counter)
-    by_file = {}  # file -> item -> grade
+    by_file = {}
     for path in a.graded:
         with open(path, newline='', encoding='utf-8') as f:
             by_file[path] = {r['item']: r['grade'].strip() for r in csv.DictReader(f) if r['grade'].strip()}

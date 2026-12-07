@@ -1,20 +1,6 @@
-#!/usr/bin/env python3
-"""
-Download AudioCaps clips as 10-second MP3s named [ytid].mp3.
+"""Download AudioCaps clips as 10-second MP3s named <ytid>.mp3.
 
-Each clip starts at the AudioCaps `start_time` and runs for 10 seconds.
-Clips already in the output folder are skipped, so the script can be rerun
-to resume or retry failures.
-
-Requirements: Python 3.8+, ffmpeg on PATH, and yt-dlp (pip install -U yt-dlp)
-
-Usage:
-    # only the clips the frontend actually uses:
-    python download_audiocaps.py --out frontend_evaluation/ytid --soundscapes output/*.soundscape.json
-    # every AudioCaps clip:
-    python download_audiocaps.py --out frontend_evaluation/ytid
-    python download_audiocaps.py --out frontend_evaluation/ytid --splits test --workers 8
-    python download_audiocaps.py --out frontend_evaluation/ytid --csv-dir ./audiocaps_csvs
+    python pipeline/preprocessing/download_audiocaps.py --out frontend_evaluation/ytid --soundscapes output/*.soundscape.json
 """
 import argparse
 import csv
@@ -95,7 +81,7 @@ def cut_clip(source, start, dest):
         if os.path.exists(tmp):
             os.remove(tmp)
         return False, (r.stderr.strip().splitlines() or ["ffmpeg failed"])[-1]
-    os.replace(tmp, dest)  # atomic: a half-written file never gets the final name
+    os.replace(tmp, dest)
     d = duration(dest)
     if d < CLIP_SECONDS - 0.5:
         return True, f"short clip ({d:.1f}s): video ends before start+10s"
@@ -135,8 +121,8 @@ def main():
                    help="soundscape JSONs (e.g. output/*.soundscape.json); download only the clips they use")
     p.add_argument("--csv-dir", help="folder with train.csv/val.csv/test.csv (default: fetch from GitHub)")
     p.add_argument("--workers", type=int, default=8)
-    p.add_argument("--cookies", help="cookies.txt for YouTube if you hit bot/age checks")
-    p.add_argument("--limit", type=int, help="only process the first N clips (for a trial run)")
+    p.add_argument("--cookies", help="cookies.txt for YouTube")
+    p.add_argument("--limit", type=int, help="only process the first N clips")
     a = p.parse_args()
 
     for tool in ("ffmpeg", "ffprobe"):

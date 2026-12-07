@@ -1,4 +1,4 @@
-"""Preprocess epub"""
+"""Preprocess an EPUB into cleaned text and segments."""
 import csv
 import json
 import os

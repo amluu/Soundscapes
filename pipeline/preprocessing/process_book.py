@@ -8,7 +8,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..'))
-from pipeline.preprocessing.book import odd_characters, process_epub, write_annotation_sheet, write_outputs  # noqa: E402
+from pipeline.preprocessing.book import odd_characters, process_epub, write_annotation_sheet, write_outputs
 
 
 def main():

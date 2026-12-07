@@ -1,0 +1,875 @@
+{
+ "book": "The Hobbit",
+ "segments": [
+  {
+   "id": 2075,
+   "segment_id": 2075,
+   "char_start": 197321,
+   "char_end": 197478,
+   "previous": "Following him they found themselves in a wide hall with a fire-place in the middle.",
+   "text": "Though it was summer there was a wood-fire burning and the smoke was rising to the blackened rafters in search of the way out through an opening in the roof.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "35698",
+    "start_sec": 22.0,
+    "ytid": "F_8yQ0uAf_I",
+    "caption": "A roaring fire crackles, snaps and pops in a small wind"
+   }
+  },
+  {
+   "id": 3219,
+   "segment_id": 3219,
+   "char_start": 320227,
+   "char_end": 320310,
+   "previous": "At the southern end the doubled waters poured out again over high waterfalls and ran away hurriedly to unknown lands.",
+   "text": "In the still evening air the noise of the falls could be heard like a distant roar.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "1184",
+    "start_sec": 9.0,
+    "ytid": "-RaCH2huqdc",
+    "caption": "Sound of waterfall followed by a laughing sound"
+   }
+  },
+  {
+   "id": 4,
+   "segment_id": 4,
+   "char_start": 622,
+   "char_end": 859,
+   "previous": "The door opened on to a tubeshaped hall like a tunnel: a very comfortable tunnel without smoke, with panelled walls, and floors tiled and carpeted, provided with polished chairs, and lots and lots of pegs for hats and coats - the hobbit was fond of visitors.",
+   "text": "The tunnel wound on and on, going fairly but not quite straight into the side of the hill - The Hill, as all the people for many miles round called it - and many little round doors opened out of it, first on one side and then on another.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "14936",
+    "start_sec": 30.0,
+    "ytid": "55jkvcFVbYQ",
+    "caption": "Doors opening and closing"
+   }
+  },
+  {
+   "id": 2510,
+   "segment_id": 2510,
+   "char_start": 240632,
+   "char_end": 240688,
+   "previous": "It charged into the dwarves and bowled them over, then gathered itself for a leap.",
+   "text": "High it sprang and cleared the water with a mighty jump.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "100180",
+    "start_sec": 230.0,
+    "ytid": "xynT170nZZY",
+    "caption": "Water trickling and splashing followed by a burst and high powered water spraying with music and a gasp"
+   }
+  },
+  {
+   "id": 3181,
+   "segment_id": 3181,
+   "char_start": 315176,
+   "char_end": 315234,
+   "previous": "The elves that were standing in the shallow .water heaved and shoved.",
+   "text": "The barrels now all lashed together creaked and fretted. .",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "107991",
+    "start_sec": 27.0,
+    "ytid": "zkKdxzNC97Y",
+    "caption": "An object creaks and slams"
+   }
+  },
+  {
+   "id": 2665,
+   "segment_id": 2665,
+   "char_start": 258050,
+   "char_end": 258106,
+   "previous": "Dead silence fell in the middle of a word.",
+   "text": "Out went all light. The fires leaped up in black smokes.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "8718",
+    "start_sec": 110.0,
+    "ytid": "2V1tYQFszU0",
+    "caption": "Fire is crackling then wind starts blowing"
+   }
+  },
+  {
+   "id": 3573,
+   "segment_id": 3573,
+   "char_start": 360061,
+   "char_end": 360141,
+   "previous": "He grasped a great two-handled cup, as heavy as he could carry, and cast one fearful eye upwards.",
+   "text": "Smaug stirred a wing, opened a claw, the rumble of his snoring changed its note.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "69380",
+    "start_sec": 0.0,
+    "ytid": "b1Jy_GiDkio",
+    "caption": "A regular snore followed by a flapping sounding one"
+   }
+  },
+  {
+   "id": 2664,
+   "segment_id": 2664,
+   "char_start": 258007,
+   "char_end": 258049,
+   "previous": "Loud and clear and fair were those songs, and out stepped Thorin into their midst.",
+   "text": "Dead silence fell in the middle of a word.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "28316",
+    "start_sec": 310.0,
+    "ytid": "BUv__aS7Lpo",
+    "caption": "Speech followed by silent"
+   }
+  },
+  {
+   "id": 3552,
+   "segment_id": 3552,
+   "char_start": 357267,
+   "char_end": 357434,
+   "previous": "Wisps of vapour floated up and past him and he began to sweat.",
+   "text": "A sound, too, began to throb in his ears, a sort of bubbling like the noise of a large pot galloping on the fire, mixed with a rumble as of a gigantic tom-cat purring.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "14136",
+    "start_sec": 18.0,
+    "ytid": "4kaM8FO0tX0",
+    "caption": "Cat meowing and rhythmic noise"
+   }
+  },
+  {
+   "id": 2832,
+   "segment_id": 2832,
+   "char_start": 275544,
+   "char_end": 275677,
+   "previous": "Not fast enough, though.",
+   "text": "They were sick and weary, and they could not go much better than a hobble and a wobble, though many of the spiders were close behind.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "20330",
+    "start_sec": 160.0,
+    "ytid": "7ZY0U5tfKyQ",
+    "caption": "Some banging and heavy breathing followed by a brief buzz of an insect"
+   }
+  },
+  {
+   "id": 3109,
+   "segment_id": 3109,
+   "char_start": 306192,
+   "char_end": 306326,
+   "previous": "Down they go, down they bump!\"",
+   "text": "So they sang as first one barrel and then another rumbled to the dark opening and was pushed over into the cold water some feet below.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "105340",
+    "start_sec": 30.0,
+    "ytid": "3qTL7QRk-tg",
+    "caption": "Water running together with distant singing and brief clanking"
+   }
+  },
+  {
+   "id": 923,
+   "segment_id": 923,
+   "char_start": 90430,
+   "char_end": 90615,
+   "previous": "He shivered. It was getting bitter cold up here, and the wind came shrill among the rocks.",
+   "text": "Boulders, too, at times came galloping down the mountain-sides, let loose by midday sun upon the snow, and passed among them (which was lucky), or over their heads (which was alarming).",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "73360",
+    "start_sec": 30.0,
+    "ytid": "dvPQlDWATJA",
+    "caption": "A clock ticks and rocks quickly"
+   }
+  },
+  {
+   "id": 155,
+   "segment_id": 155,
+   "char_start": 16183,
+   "char_end": 16217,
+   "previous": "Not a ring, but a hard rat-tat on the hobbit's beautiful green door.",
+   "text": "Somebody was banging with a stick!",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "18836",
+    "start_sec": 30.0,
+    "ytid": "6s4qJJ_lELo",
+    "caption": "Banging on a door"
+   }
+  },
+  {
+   "id": 4147,
+   "segment_id": 4147,
+   "char_start": 415668,
+   "char_end": 415739,
+   "previous": "Fire leaped from thatched roofs and wooden beam-ends as he hurtled down and past and round again, though all had been drenched with water before he came.",
+   "text": "Once more water was flung by a hundred hands wherever a spark appeared.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "9297",
+    "start_sec": 30.0,
+    "ytid": "2jGqW2REJrI",
+    "caption": "A splash followed with banging then more splashes"
+   }
+  },
+  {
+   "id": 1876,
+   "segment_id": 1876,
+   "char_start": 178469,
+   "char_end": 178631,
+   "previous": "Bilbo had escaped only just in time!",
+   "text": "Soon the light of the burning was faint below, a red twinkle on the black floor; and they were high up in the sky, rising all the time in strong sweeping circles.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "16367",
+    "start_sec": 80.0,
+    "ytid": "5iiK7y4tWfU",
+    "caption": "A crackling fire and a wind blowing"
+   }
+  },
+  {
+   "id": 231,
+   "segment_id": 231,
+   "char_start": 24193,
+   "char_end": 24273,
+   "previous": "The dragon's ire more fierce than fire\nLaid low their towers and houses frail.",
+   "text": "The mountain smoked beneath the moon;\nThe dwarves, they heard the tramp of doom.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "7003",
+    "start_sec": 30.0,
+    "ytid": "1ni2n7qcjDI",
+    "caption": "Something can be heard walking then the wind picks up"
+   }
+  },
+  {
+   "id": 936,
+   "segment_id": 936,
+   "char_start": 92595,
+   "char_end": 92807,
+   "previous": "More terrible still are thunder and lightning in the mountains at night, when storms come up from East and West and make war.",
+   "text": "The lightning splinters on the peaks, and rocks shiver, and great crashes split the air and go rolling and tumbling into every cave and hollow; and the darkness is filled with overwhelming noise and sudden light.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "8142",
+    "start_sec": 10.0,
+    "ytid": "2Gr0eI5Y2X8",
+    "caption": "Thunder booms and cracks as rain falls heavily"
+   }
+  },
+  {
+   "id": 1008,
+   "segment_id": 1008,
+   "char_start": 100428,
+   "char_end": 100642,
+   "previous": "It was lit by a great red fire in the middle, and by torches along the walls, and it was full of goblins.",
+   "text": "They all laughed and stamped and clapped their hands, when the dwarves (with poor little Bilbo at the back and nearest to the whips) came running in, while the goblin-drivers whooped and cracked their whips behind.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "48807",
+    "start_sec": 0.0,
+    "ytid": "Nw03Pxb-7i8",
+    "caption": "Footsteps followed by two bangs then people laughing"
+   }
+  },
+  {
+   "id": 2890,
+   "segment_id": 2890,
+   "char_start": 281884,
+   "char_end": 282036,
+   "previous": "In a great cave some miles within the edge of Mirkwood on its eastern side there lived at this time their greatest king.",
+   "text": "Before his huge doors of stone a river ran out of the heights of the forest and flowed on and out into the marshes at the feet of the high wooded lands.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "105576",
+    "start_sec": 130.0,
+    "ytid": "ROootH-mtEI",
+    "caption": "Water flowing down a river"
+   }
+  },
+  {
+   "id": 3911,
+   "segment_id": 3911,
+   "char_start": 392366,
+   "char_end": 392696,
+   "previous": "Down, down they went.",
+   "text": "The dwarves could not, course, compare with the hobbit in real stealth, and the made a deal of puffing and shuffling which echoes magnified alarmingly; but though every now and again Bilbo in fear stopped and listened, not a sound stirred below Near the bottom, as well as he could judge, Bilbo slipped on his ring and went ahead.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "101466",
+    "start_sec": 140.0,
+    "ytid": "z-5iXwiPAK4",
+    "caption": "Several men talk followed by shuffling and a ring"
+   }
+  },
+  {
+   "id": 3771,
+   "segment_id": 3771,
+   "char_start": 377306,
+   "char_end": 377508,
+   "previous": "Surely, O Smaug the unassessably wealthy, you must realize that your success has made you some bitter enemies?\"",
+   "text": "Then Smaug really did laugh-a devastating sound which shook Bilbo to the floor, while far up in the tunnel the dwarves huddled together and imagined that the hobbit had come to a sudden and a nasty end.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "32492",
+    "start_sec": 20.0,
+    "ytid": "Dgeo3gtJTCQ",
+    "caption": "Heavy breathing followed by a loud burst and people laughing"
+   }
+  },
+  {
+   "id": 964,
+   "segment_id": 964,
+   "char_start": 95758,
+   "char_end": 95915,
+   "previous": "There was just room to get the ponies through with a squeeze, when they had been unpacked and unsaddled.",
+   "text": "As they passed under the arch, it was good to hear the wind and the rain outside instead of all about them, and to feel safe from the giants and their rocks.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "2124",
+    "start_sec": 230.0,
+    "ytid": "-pFFGxfe-00",
+    "caption": "Sound of rain and wind"
+   }
+  },
+  {
+   "id": 1720,
+   "segment_id": 1720,
+   "char_start": 162916,
+   "char_end": 162977,
+   "previous": "It was answered by another away to the right and a good deal nearer to them; then by another not far away to the left.",
+   "text": "It was wolves howling at the moon, wolves gathering together!",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "541",
+    "start_sec": 30.0,
+    "ytid": "-CPNNk0Yy_o",
+    "caption": "Many dogs howling at the same time"
+   }
+  },
+  {
+   "id": 2228,
+   "segment_id": 2228,
+   "char_start": 211125,
+   "char_end": 211373,
+   "previous": "The fire burned low and he fell asleep.",
+   "text": "Yet in the night he woke: the fire had now sunk to a few embers; the dwarves and Gandalf were all asleep, to judge by their breathing; a splash of white on the floor came from the high moon, which was peering down through the smokehole in the roof.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "6254",
+    "start_sec": 30.0,
+    "ytid": "1VQZAJgvzWI",
+    "caption": "Silence and some faint cracking noises, a cat meows"
+   }
+  },
+  {
+   "id": 1960,
+   "segment_id": 1960,
+   "char_start": 187215,
+   "char_end": 187337,
+   "previous": "There was a flat space on the top of the hill of stone and a well worn path with many steps leading down it to the river, across which a ford of huge flat stones led to the grass-land beyond the stream.",
+   "text": "There was a little cave (a wholesome one with a pebbly floor) at the foot of the steps and near the end of the stony ford.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "103243",
+    "start_sec": 10.0,
+    "ytid": "V8A0VRGdgwM",
+    "caption": "Pebbles and rocks bouncing off of a wooden surface as footsteps walk on gravel and dirt followed by a goat baaing as a muffled animal moan in the background"
+   }
+  },
+  {
+   "id": 2195,
+   "segment_id": 2195,
+   "char_start": 207379,
+   "char_end": 207608,
+   "previous": "They were not forgotten.",
+   "text": "The other ponies came in rolling round drum-shaped sections of logs, smoothed and polished, and low enough even for Bilbo; so soon they were all seated at Beorn's table, and the hall had not seen such a gathering for many a year.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "403",
+    "start_sec": 30.0,
+    "ytid": "-91lUg0_Gl8",
+    "caption": "The sound of a horse walking on wood"
+   }
+  },
+  {
+   "id": 3328,
+   "segment_id": 3328,
+   "char_start": 332470,
+   "char_end": 332658,
+   "previous": "A large house was given up to Thorin and his company; boats and rowers were put at their service; and crowds sat outside and sang songs all day, or cheered if any dwarf showed so much as his nose.",
+   "text": "Some of the songs were old ones; but some of them were quite new and spoke confidently of the sudden death of the dragon and of cargoes of rich presents coming down the river to Lake-town.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "26983",
+    "start_sec": 20.0,
+    "ytid": "AogkKcNhThs",
+    "caption": "Singing followed by rustling"
+   }
+  },
+  {
+   "id": 42,
+   "segment_id": 42,
+   "char_start": 6226,
+   "char_end": 6407,
+   "previous": "There's no hurry, we have all the day before us!\"",
+   "text": "Then Bilbo sat down on a seat by his door, crossed his legs, and blew out a beautiful grey ring of smoke that sailed up into the air without breaking and floated away over The Hill.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "16367",
+    "start_sec": 80.0,
+    "ytid": "5iiK7y4tWfU",
+    "caption": "A crackling fire and a wind blowing"
+   }
+  },
+  {
+   "id": 986,
+   "segment_id": 986,
+   "char_start": 98495,
+   "char_end": 98580,
+   "previous": "It had wakened him up wide in a splintered second, and when goblins came to grab him, there was a terrible flash like lightning in the cave, a smell like gunpowder, and several of them fell dead.",
+   "text": "The crack closed with a snap, and Bilbo and the dwarves were on the wrong side of it!",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "4219",
+    "start_sec": 0.0,
+    "ytid": "0fbPre0YtT8",
+    "caption": "Cracking and crinkling"
+   }
+  },
+  {
+   "id": 3424,
+   "segment_id": 3424,
+   "char_start": 343230,
+   "char_end": 343363,
+   "previous": "Fili and Kili and the hobbit went back one day down the valley and scrambled among the tumbled rocks at its southern corner.",
+   "text": "About midday, creeping behind a great stone that stood alone like a pillar, Bilbo came on what looked like rough steps going upwards.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "6273",
+    "start_sec": 12.0,
+    "ytid": "1W2mhDjodyc",
+    "caption": "Steps crunch on the ground, followed by some taps and thumps"
+   }
+  },
+  {
+   "id": 1881,
+   "segment_id": 1881,
+   "char_start": 178989,
+   "char_end": 179225,
+   "previous": "He used to turn queer if he looked over the edge of quite a little cliff; and he had never liked ladders, let alone trees (never having had to escape from wolves before).",
+   "text": "So you can imagine how his head swam now, when he looked down between his dangling toes and saw the dark lands opening wide underneath him, touched here and there with the light of the moon on a hill-side rock or a stream in the plains.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "109724",
+    "start_sec": 16.0,
+    "ytid": "s6DESzUTGjY",
+    "caption": "Distant waters roar amid foreground jostling and a gasp"
+   }
+  },
+  {
+   "id": 102,
+   "segment_id": 102,
+   "char_start": 10847,
+   "char_end": 10944,
+   "previous": "Yesterday he had been too flustered to do anything of the kind.",
+   "text": "Just before tea-time there came a tremendous ring on the front-door bell, and then he remembered!",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "87580",
+    "start_sec": 30.0,
+    "ytid": "oLWD12kc-R8",
+    "caption": "A clock ticking followed by bells ringing"
+   }
+  },
+  {
+   "id": 938,
+   "segment_id": 938,
+   "char_start": 92863,
+   "char_end": 92959,
+   "previous": "Bilbo had never seen or imagined anything of the kind.",
+   "text": "They were high up in a narrow place, with a dreadful fall into a dim valley at one side of them.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "90210",
+    "start_sec": 10.0,
+    "ytid": "qIZcoJ_w3oA",
+    "caption": "As a steady wind blows, water falls somewhere nearby"
+   }
+  },
+  {
+   "id": 229,
+   "segment_id": 229,
+   "char_start": 23965,
+   "char_end": 24113,
+   "previous": "The pines were roaring on the height,\nThe winds were moaning in the night.",
+   "text": "The fire was red, it flaming spread;\nThe trees like torches biased with light,\nThe bells were ringing in the dale\nAnd men looked up with faces pale;",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "37330",
+    "start_sec": 7.0,
+    "ytid": "GYUSMpjHa78",
+    "caption": "People talk as a fire burns in the background"
+   }
+  },
+  {
+   "id": 2229,
+   "segment_id": 2229,
+   "char_start": 211374,
+   "char_end": 211468,
+   "previous": "Yet in the night he woke: the fire had now sunk to a few embers; the dwarves and Gandalf were all asleep, to judge by their breathing; a splash of white on the floor came from the high moon, which was peering down through the smokehole in the roof.",
+   "text": "There was a growling sound outside, and a noise as of some great animal scuffling at the door.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "56002",
+    "start_sec": 40.0,
+    "ytid": "Sl5XkPfah_Q",
+    "caption": "An animal growls nearby"
+   }
+  },
+  {
+   "id": 1550,
+   "segment_id": 1550,
+   "char_start": 145989,
+   "char_end": 146015,
+   "previous": "And-there was the ring still, in his left pocket, and it slipped on his finger.",
+   "text": "The goblins stopped short.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "86671",
+    "start_sec": 70.0,
+    "ytid": "ndCCcNVcYa4",
+    "caption": "Clanking followed and some breathing followed by a bang"
+   }
+  },
+  {
+   "id": 1874,
+   "segment_id": 1874,
+   "char_start": 178384,
+   "char_end": 178430,
+   "previous": "They went up in crackling fire.",
+   "text": "There was a sudden flurry of sparks and smoke.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "62627",
+    "start_sec": 1.0,
+    "ytid": "XMEzXcw4GbM",
+    "caption": "Fire crackling and metal rattling for a brief moment"
+   }
+  },
+  {
+   "id": 1007,
+   "segment_id": 1007,
+   "char_start": 100322,
+   "char_end": 100427,
+   "previous": "The general meaning of the song was only too plain; for now the goblins took out whips and whipped them with a swish, smack!, and set them running as fast as they could in front of them; and more than one of the dwarves were already yammering and bleating like anything, when they stumbled into a big cavern.",
+   "text": "It was lit by a great red fire in the middle, and by torches along the walls, and it was full of goblins.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "37330",
+    "start_sec": 7.0,
+    "ytid": "GYUSMpjHa78",
+    "caption": "People talk as a fire burns in the background"
+   }
+  },
+  {
+   "id": 2750,
+   "segment_id": 2750,
+   "char_start": 267234,
+   "char_end": 267418,
+   "previous": "As he sang he threw some more stones and stamped.",
+   "text": "Practically all the spiders in the place came after him: some dropped to the ground, others raced along the branches, swung from tree to tree, or cast new ropes across the dark spaces.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "107445",
+    "start_sec": 0.0,
+    "ytid": "v5cSxLaHADY",
+    "caption": "Rustling followed by an object ripping."
+   }
+  },
+  {
+   "id": 5061,
+   "segment_id": 5061,
+   "char_start": 498246,
+   "char_end": 498356,
+   "previous": "After a week, therefore, he said farewell to Elrond, and giving him such small gifts as he would accept, he rode away with Gandalf.",
+   "text": "Even as they left the valley the sky darkened in the West before them, and wind and rain came up to meet them.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "69965",
+    "start_sec": 360.0,
+    "ytid": "bSe9PVBg4X0",
+    "caption": "Wind along with rain"
+   }
+  },
+  {
+   "id": 380,
+   "segment_id": 380,
+   "char_start": 39527,
+   "char_end": 39673,
+   "previous": "One day he flew up into the air and came south.",
+   "text": "The first we heard of it was a noise like a hurricane coming from the North, and the pine-trees on the Mountain creaking and cracking in the wind.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "82377",
+    "start_sec": 30.0,
+    "ytid": "kWDZ7K2TOlA",
+    "caption": "Heavy wind and a breaking noise"
+   }
+  },
+  {
+   "id": 4080,
+   "segment_id": 4080,
+   "char_start": 408151,
+   "char_end": 408335,
+   "previous": "\"Let us follow Balm's path!\"",
+   "text": "Under the rocky wall to the right there was no path, so on they trudged among the stones on the left side of the river, and the emptiness and desolation soon sobered even Thorin again.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "30932",
+    "start_sec": 30.0,
+    "ytid": "Csk396LjH6M",
+    "caption": "Water flushes down, then footsteps"
+   }
+  },
+  {
+   "id": 971,
+   "segment_id": 971,
+   "char_start": 96464,
+   "char_end": 96727,
+   "previous": "Oin and Gloin wanted to light a fire at the door to dry their clothes, but Gandalf would not hear of it.",
+   "text": "So they spread out their wet things on the floor, and got dry ones out of their bundles; then they made their blankets comfortable, got out their pipes and blew smoke rings, which Gandalf turned into different colours and set dancing up by the roof to amuse them.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "16845",
+    "start_sec": 13.0,
+    "ytid": "5ww9Fjpvxy4",
+    "caption": "Some rustling followed by a cat meowing"
+   }
+  },
+  {
+   "id": 985,
+   "segment_id": 985,
+   "char_start": 98298,
+   "char_end": 98493,
+   "previous": "But not Gandalf. Bilbo's yell had done that much good.",
+   "text": "It had wakened him up wide in a splintered second, and when goblins came to grab him, there was a terrible flash like lightning in the cave, a smell like gunpowder, and several of them fell dead.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "4497",
+    "start_sec": 8.0,
+    "ytid": "0n1etUBX0no",
+    "caption": "Sudden explosion or gunshot"
+   }
+  },
+  {
+   "id": 4129,
+   "segment_id": 4129,
+   "char_start": 413306,
+   "char_end": 413395,
+   "previous": "\"Cut the bridges! To arms!",
+   "text": "To arms!\" Then warning trumpets were suddenly sounded, and echoed along the rocky shores.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "61012",
+    "start_sec": 10.0,
+    "ytid": "WDHMmJHz2rg",
+    "caption": "Whistling followed by a trumpet being blown"
+   }
+  },
+  {
+   "id": 1167,
+   "segment_id": 1167,
+   "char_start": 117705,
+   "char_end": 117820,
+   "previous": "He was Gollum - as dark as darkness, except for two big round pale eyes in his thin face.",
+   "text": "He had a little boat, and he rowed about quite quietly on the lake; for lake it was, wide and deep and deadly cold.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "27657",
+    "start_sec": 30.0,
+    "ytid": "BADztB3YwKk",
+    "caption": "A rowing of paddle boat on water"
+   }
+  },
+  {
+   "id": 2582,
+   "segment_id": 2582,
+   "char_start": 248923,
+   "char_end": 249093,
+   "previous": "And what is the use of sending a hobbit!\" they cried, as if it was his fault.",
+   "text": "They did not care tuppence about the butterflies, and were only made more angry when he told them of the beautiful breeze, which they were too heavy to climb up and feel.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "108793",
+    "start_sec": 70.0,
+    "ytid": "uGS7O46tlSo",
+    "caption": "Men speak and insects buzz as the wind blows"
+   }
+  },
+  {
+   "id": 3157,
+   "segment_id": 3157,
+   "char_start": 312099,
+   "char_end": 312248,
+   "previous": "He could see the paler sky between them.",
+   "text": "The dark river opened suddenly wide, and there it was joined to the main water of the Forest River flowing down in haste from the king's great doors.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "24331",
+    "start_sec": 20.0,
+    "ytid": "9YsDwNCDWAU",
+    "caption": "A stream of water flows into a larger body of water"
+   }
+  },
+  {
+   "id": 2549,
+   "segment_id": 2549,
+   "char_start": 244936,
+   "char_end": 245006,
+   "previous": "Yet the light only showed them endless lines of straight grey trunks like the pillars of some huge twilight hall.",
+   "text": "There was a breath of air and a noise of wind, but it had a sad sound.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "32269",
+    "start_sec": 11.0,
+    "ytid": "D_Z4sIBxFdQ",
+    "caption": "Somebody cries while wind blows"
+   }
+  },
+  {
+   "id": 5007,
+   "segment_id": 5007,
+   "char_start": 493824,
+   "char_end": 494077,
+   "previous": "Again it was evening, their ponies were tired, especially the one that carried the baggage; and they all felt in need of rest.",
+   "text": "As they rode down the steep path, Bilbo heard the elves still singing in the trees, as if they had not stopped since he left; and as soon as their riders came down into the lower glades of the wood they burst into a song of much the same kind as before.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "10122",
+    "start_sec": 160.0,
+    "ytid": "33sI38jHmNI",
+    "caption": "The wind is blowing, birds are singing, and a hoofed animal trots"
+   }
+  },
+  {
+   "id": 4139,
+   "segment_id": 4139,
+   "char_start": 414497,
+   "char_end": 414662,
+   "previous": "Roaring he swept back over the town.",
+   "text": "A hail of dark arrows leaped up and snapped and rattled on his scales and jewels, and their shafts fell back kindled by his breath burning and hissing into the lake.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "20730",
+    "start_sec": 30.0,
+    "ytid": "7lNA0y99zfg",
+    "caption": "Horse is running while an individual is firing a bow and arrow. Someone is then hit and in pain"
+   }
+  },
+  {
+   "id": 935,
+   "segment_id": 935,
+   "char_start": 92469,
+   "char_end": 92594,
+   "previous": "You know how terrific a really big thunderstorm can be down in the land and in a river-valley; especially at times when two great thunderstorms meet and clash.",
+   "text": "More terrible still are thunder and lightning in the mountains at night, when storms come up from East and West and make war.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "103884",
+    "start_sec": 30.0,
+    "ytid": "ESjMIqrvRj4",
+    "caption": "Rain and thunder in a storm"
+   }
+  },
+  {
+   "id": 2027,
+   "segment_id": 2027,
+   "char_start": 193146,
+   "char_end": 193206,
+   "previous": "Especially there was clover, waving patches of cockscomb clover, and purple clover, and wide stretches of short white sweet honey-smelling clover.",
+   "text": "There was a buzzing and a whirring and a droning in the air.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "22480",
+    "start_sec": 14.0,
+    "ytid": "8dSgX-97EIo",
+    "caption": "A persistent buzzing"
+   }
+  },
+  {
+   "id": 2807,
+   "segment_id": 2807,
+   "char_start": 273257,
+   "char_end": 273381,
+   "previous": "For he saw spiders swarming up all the neighboring trees, and crawling along the boughs above the heads of the dwarves.",
+   "text": "Down the dwarves scrambled or jumped or dropped, eleven all in a heap, most of them very shaky and little use on their legs.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "6273",
+    "start_sec": 12.0,
+    "ytid": "1W2mhDjodyc",
+    "caption": "Steps crunch on the ground, followed by some taps and thumps"
+   }
+  },
+  {
+   "id": 3872,
+   "segment_id": 3872,
+   "char_start": 388873,
+   "char_end": 388952,
+   "previous": "The rock boomed, the walls cracked and stones fell from the roof on their heads.",
+   "text": "What would have happened if the door had still been open I don't like to think.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "77771",
+    "start_sec": 30.0,
+    "ytid": "h8z0fCd9ubg",
+    "caption": "A door is closed"
+   }
+  },
+  {
+   "id": 1615,
+   "segment_id": 1615,
+   "char_start": 151878,
+   "char_end": 151973,
+   "previous": "\"Good heavens! Can you ask!",
+   "text": "Goblins fighting and biting in the dark, everybody falling over bodies and hitting one another!",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "86671",
+    "start_sec": 70.0,
+    "ytid": "ndCCcNVcYa4",
+    "caption": "Clanking followed and some breathing followed by a bang"
+   }
+  },
+  {
+   "id": 5097,
+   "segment_id": 5097,
+   "char_start": 501588,
+   "char_end": 501636,
+   "previous": "If he was surprised, they were more surprised still.",
+   "text": "He had arrived back in the middle of an auction!",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "1727",
+    "start_sec": 110.0,
+    "ytid": "-eZegd8pt-A",
+    "caption": "Some clanking, bids chirp in the distance"
+   }
+  },
+  {
+   "id": 2833,
+   "segment_id": 2833,
+   "char_start": 275678,
+   "char_end": 275864,
+   "previous": "They were sick and weary, and they could not go much better than a hobble and a wobble, though many of the spiders were close behind.",
+   "text": "Every now and then they had to turn and fight the creatures that were overtaking them and already some spiders were in the trees above them and throwing down their long clinging threads.",
+   "has_sound": true,
+   "clip": {
+    "audiocaps_id": "20330",
+    "start_sec": 160.0,
+    "ytid": "7ZY0U5tfKyQ",
+    "caption": "Some banging and heavy breathing followed by a brief buzz of an insect"
+   }
+  }
+ ]
+}

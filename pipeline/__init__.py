@@ -1,1 +1,1 @@
-"""im  a book processing and clip matching package now for EPUB -> cleaned text -> segments -> matched captions."""
+"""Book processing and clip matching: EPUB -> cleaned text -> segments -> matched captions."""

@@ -12,8 +12,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import average_precision_score, precision_recall_fscore_support
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..'))
-from pipeline.matching.methods import to_csr  # noqa: E402
-from pipeline.matching.tfidf import TfidfVectorizer  # noqa: E402
+from pipeline.matching.methods import to_csr
+from pipeline.matching.tfidf import TfidfVectorizer
 
 
 def chapters(spec):
@@ -71,7 +71,7 @@ def main():
     C = max([0.1, 0.3, 1, 3, 10, 30], key=lambda c: scores(y[dev], fit(X[tr], y[tr], c).predict_proba(X[dev])[:, 1])[2])
     model = fit(X[tr], y[tr], C)
     p = model.predict_proba(X)[:, 1]
-    loco = np.zeros(len(y))  # leave-one-chapter-out
+    loco = np.zeros(len(y))
     for c in np.unique(chap[labelled]):
         held = labelled & (chap == c)
         loco[held] = fit(X[labelled & ~held], y[labelled & ~held], C).predict_proba(X[held])[:, 1]

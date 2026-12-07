@@ -1,31 +1,6 @@
-#!/usr/bin/env python3
-"""
-Build data/raw/audiocaps_clean.csv and data/raw/audiocaps_clips.csv for
-pipeline/matching/match.py.
+"""Build data/raw/audiocaps_clean.csv and data/raw/audiocaps_clips.csv from AudioCaps and AudioSet.
 
-audiocaps_clean.csv   audiocap_id, youtube_id, start_time, caption
-    Every AudioCaps caption (train + val + test by default), whitespace
-    normalised, empty captions dropped, and exact duplicate captions for the
-    same clip dropped.
-
-audiocaps_clips.csv   youtube_id, start_time, speech_or_music, has_speech,
-                      has_music, label_source, audioset_labels
-    One row per clip. speech_or_music is "True" when the clip's AudioSet labels
-    include Speech or Music (or any of their sub-classes), which is what
-    match.py uses to drop noisy clips. If a clip is missing from AudioSet, a
-    caption keyword check is used instead (label_source = "caption").
-
-Usage (from the repo root):
-    python build_audiocaps_csvs.py
-    python build_audiocaps_csvs.py --audiocaps-version 2
-    python build_audiocaps_csvs.py --csv-dir path/to/audiocaps_csvs
-    # after downloading audio, keep only clips whose mp3 exists:
-    python build_audiocaps_csvs.py --audio-dir frontend_evaluation/ytid
-
-Sources (fetched automatically unless local copies are given):
-    AudioCaps   https://github.com/cdjkim/audiocaps   (dataset/ or dataset2.0/)
-    AudioSet    https://research.google.com/audioset/download.html
-                (segment CSVs + ontology.json; unbalanced_train is ~100 MB)
+    python pipeline/preprocessing/build_audiocaps_csvs.py
 """
 import argparse
 import csv
@@ -44,10 +19,9 @@ AUDIOSET_URL = "http://storage.googleapis.com/us_audioset/youtube_corpus/v1/csv/
 AUDIOSET_FILES = ["eval_segments", "balanced_train_segments", "unbalanced_train_segments"]
 ONTOLOGY_URL = "https://raw.githubusercontent.com/audioset/ontology/master/ontology.json"
 
-SPEECH_ID = "/m/09x0r"  # Speech
-MUSIC_ID = "/m/04rlf"   # Music
+SPEECH_ID = "/m/09x0r"
+MUSIC_ID = "/m/04rlf"
 
-# Fallback only, for clips not found in AudioSet.
 SPEECH_WORDS = re.compile(r"\b(speak|speaks|speaking|speech|talk|talks|talking|narrat\w*|"
                           r"conversation|announc\w*|says|said|voice|voices|whisper\w*|"
                           r"shout\w*|yell\w*|laugh\w*|sing|sings|singing|chant\w*)\b", re.I)
@@ -115,7 +89,6 @@ def load_audioset_labels(ytids, audioset_dir):
                 continue
             ytid, _, rest = line.partition(",")
             if ytid in ytids:
-                # YTID, start_seconds, end_seconds, "label1,label2,..."
                 m = re.search(r'"([^"]*)"', rest)
                 labels[ytid] = set(m.group(1).split(",")) if m else set()
     return labels
