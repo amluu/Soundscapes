@@ -1,19 +1,27 @@
+# data and models (too large or not ours to share)
 data/
+models/
 *.epub
 *.mobi
 *.azw3
 *.txt
 !requirements.txt
 
+# secrets
+.env
+
+# Python
 __pycache__/
 *.pyc
 .venv/
-.env
 .ipynb_checkpoints/
+
+# OS files
 .DS_Store
+desktop.ini
 
-models/
-
-
-.env
+# scratch
 temp_voice.mp3
+report/
+output/eval/
+output/*llm_todo*.json
